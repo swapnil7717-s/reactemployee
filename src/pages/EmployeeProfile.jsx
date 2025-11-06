@@ -17,16 +17,16 @@ function EmployeeProfile() {
 
   useEffect(() => {
     axios
-      .get(`https://employeeapi-1-8lwn.onrender.com/getById?id=${id}`)
+      .get(`https://employee-crud-tryq.onrender.com/getById?id=${id}`)
       .then((response) => setEmployee(response.data))
       .catch(() => alert("something went wrong during fetch profile"));
-  }, [id]);
+  }, []);
 
   const updateEmployee = (e) => {
     e.preventDefault();
 
     axios
-      .put("https://employeeapi-1-8lwn.onrender.com/update", {
+      .put("https://employee-crud-tryq.onrender.com/update", {
         id: employee.id,
         name: employee.name,
         email: employee.email,

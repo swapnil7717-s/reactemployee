@@ -22,7 +22,7 @@ function Register() {
     e.preventDefault();
 
     axios
-      .post("https://employeeapi-1-8lwn.onrender.com/register", {
+      .post("https://employee-crud-tryq.onrender.com/register", {
         name: employee.name,
         email: employee.email,
         password: employee.password,
